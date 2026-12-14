@@ -1,0 +1,172 @@
+[
+  {
+    "title": "Tensor Decomposition by Iterative Whitening and Rank-One ALS",
+    "author": "Qian Sun",
+    "file": "tensor-als.pdf",
+    "sha256": "2dc2e65d015fa9ab9abe822e788756d32d34257d1c3f934087b8a2a1b3cb3cda",
+    "git_commit_utc": "2026-12-12T18:43:32Z",
+    "git_commit": "bcab42c9a67a0b71d099661634bbc73d88f07bb5",
+    "github_pdf": "https://github.com/sqa2022/research/blob/bcab42c9a67a0b71d099661634bbc73d88f07bb5/tensor-als.pdf",
+    "original_problem": "https://proceedings.mlr.press/v336/arvanitakis26a.html"
+  },
+  {
+    "title": "The Cost of Confidence in Noisy Matrix Games",
+    "author": "Qian Sun",
+    "file": "matrix-games.pdf",
+    "sha256": "5beb0f4a468f102032bc2a16282fab1706ff79764c7f290c5dda30f365174ffd",
+    "git_commit_utc": "2026-12-12T18:43:32Z",
+    "git_commit": "bcab42c9a67a0b71d099661634bbc73d88f07bb5",
+    "github_pdf": "https://github.com/sqa2022/research/blob/bcab42c9a67a0b71d099661634bbc73d88f07bb5/matrix-games.pdf",
+    "original_problem": "https://proceedings.mlr.press/v291/maiti25b.html"
+  },
+  {
+    "title": "A Robust Change of Equilibrium in Noisy Matrix Games",
+    "author": "Qian Sun",
+    "file": "matrix-perturbations.pdf",
+    "sha256": "659c5dc1c8ca129b7e51ec0132aa1bace51c1ff91c80eac0b15feb08f6279b96",
+    "git_commit_utc": "2026-12-13T12:17:38Z",
+    "git_commit": "6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40",
+    "github_pdf": "https://github.com/sqa2022/research/blob/6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40/matrix-perturbations.pdf",
+    "original_problem": "https://proceedings.mlr.press/v291/maiti25b.html"
+  },
+  {
+    "title": "Instance-Optimal Identity Testing at a Fixed Distance",
+    "author": "Qian Sun",
+    "file": "identity-testing.pdf",
+    "sha256": "3b266a1620d0d556088a822975452a48306ee9d765b4888bb7111d9fcbddfe2b",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/identity-testing.pdf",
+    "original_problem": "https://proceedings.mlr.press/v247/canonne24a.html"
+  },
+  {
+    "title": "Direct Sums of Classification Problems",
+    "author": "Qian Sun",
+    "file": "direct-sums.pdf",
+    "sha256": "4845db90afe66b089e0a565606fc0d811d5b45822c270cdb1b118a61ba2bcfad",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/direct-sums.pdf",
+    "original_problem": "https://proceedings.mlr.press/v247/hanneke24c.html"
+  },
+  {
+    "title": "The Cost of Unknown Marginals in Multi-Distribution Learning",
+    "author": "Qian Sun",
+    "file": "multi-distribution-learning.pdf",
+    "sha256": "37d0c87370c16bb3fec2c88de829575a9911de18ebf6bffe0b8fa9f127563511",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/multi-distribution-learning.pdf",
+    "original_problem": "https://proceedings.mlr.press/v195/awasthi23a.html"
+  },
+  {
+    "title": "Optimal Diagonal Priming for Sparse Online Prediction",
+    "author": "Qian Sun",
+    "file": "feature-priming.pdf",
+    "sha256": "0be710f8a7da1503abde42832c4bfba69e813edbdd4b79b36644cc7fe520fd3a",
+    "git_commit_utc": "2026-12-13T12:48:46Z",
+    "git_commit": "e6e84ef212161769f88cb386121a6b05241909c0",
+    "github_pdf": "https://github.com/sqa2022/research/blob/e6e84ef212161769f88cb386121a6b05241909c0/feature-priming.pdf",
+    "original_problem": "https://proceedings.mlr.press/v195/warmuth23a.html"
+  },
+  {
+    "title": "Squared Expert Weights and the Price of a Single Gradient Step",
+    "author": "Qian Sun",
+    "file": "squared-experts.pdf",
+    "sha256": "64fff48e8d9e5dde1821d705f0ab96b07999363e9a6074697705c06340b3f866",
+    "git_commit_utc": "2026-12-13T12:17:38Z",
+    "git_commit": "6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40",
+    "github_pdf": "https://github.com/sqa2022/research/blob/6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40/squared-experts.pdf",
+    "original_problem": "https://proceedings.mlr.press/v195/warmuth23a.html"
+  },
+  {
+    "title": "Limits of Square-Parametrized Least Squares",
+    "author": "Qian Sun",
+    "file": "square-networks.pdf",
+    "sha256": "78609c44d4a1b28265156f66b5b9e3f65b1feafab156c4d6317abd9db6566d15",
+    "git_commit_utc": "2026-12-13T12:17:38Z",
+    "git_commit": "6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40",
+    "github_pdf": "https://github.com/sqa2022/research/blob/6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40/square-networks.pdf",
+    "original_problem": "https://proceedings.mlr.press/v195/warmuth23a.html"
+  },
+  {
+    "title": "Finite-Horizon Regret on Feedback Graphs",
+    "author": "Qian Sun",
+    "file": "feedback-graphs.pdf",
+    "sha256": "ea78ad93a1930a15669b13d3cee0765420a562ebea7f1cb234904dace174c3c3",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/feedback-graphs.pdf",
+    "original_problem": "https://proceedings.mlr.press/v178/open-problem-marinov22a.html"
+  },
+  {
+    "title": "The Cost of Finding Informative Cascade Sources",
+    "author": "Qian Sun",
+    "file": "active-sources.pdf",
+    "sha256": "b878bf6c0e272515a2f01605c6891a072ddd0eb6ba28033a46ef7c0672d9be89",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/active-sources.pdf",
+    "original_problem": "https://proceedings.mlr.press/v35/gomezrodriguez14.html"
+  },
+  {
+    "title": "Estimating Neighbor-Weighted Attachment from One Graph",
+    "author": "Qian Sun",
+    "file": "network-estimation.pdf",
+    "sha256": "b342e07600f66ebffb359a65b44b37e40b6577e2212d26fcdcad96fae001274f",
+    "git_commit_utc": "2026-12-13T12:29:26Z",
+    "git_commit": "864da980537c5b92e9b517063f3e41c390df0f4f",
+    "github_pdf": "https://github.com/sqa2022/research/blob/864da980537c5b92e9b517063f3e41c390df0f4f/network-estimation.pdf",
+    "original_problem": "https://proceedings.mlr.press/v23/ramon12.html"
+  },
+  {
+    "title": "What Can One Network Snapshot Identify?",
+    "author": "Qian Sun",
+    "file": "snapshot-learnability.pdf",
+    "sha256": "5d17beb81d8c39ed5a75f1d34bc5c60684ad069bd7539213ddb756eda8f78989",
+    "git_commit_utc": "2026-12-13T12:17:38Z",
+    "git_commit": "6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40",
+    "github_pdf": "https://github.com/sqa2022/research/blob/6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40/snapshot-learnability.pdf",
+    "original_problem": "https://proceedings.mlr.press/v23/ramon12.html"
+  },
+  {
+    "title": "Learning Boolean Functions from Labeled Faces",
+    "author": "Qian Sun",
+    "file": "missing-information.pdf",
+    "sha256": "a89881ecbf42ac18c629dd89c8a161d7e81d5881218b0b10a0de44a40a76f7b3",
+    "git_commit_utc": "2026-12-13T12:29:26Z",
+    "git_commit": "864da980537c5b92e9b517063f3e41c390df0f4f",
+    "github_pdf": "https://github.com/sqa2022/research/blob/864da980537c5b92e9b517063f3e41c390df0f4f/missing-information.pdf",
+    "original_problem": "https://proceedings.mlr.press/v19/michael11a.html"
+  },
+  {
+    "title": "How Slowly Can Bayesian Predictive Risk Decay?",
+    "author": "Qian Sun",
+    "file": "bayes-risk.pdf",
+    "sha256": "aa731021c5e3fc6e13c4e2035b7cd06d0033358b68b00cf4fe32865e0e740183",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/bayes-risk.pdf",
+    "original_problem": "https://proceedings.mlr.press/v19/grunwald11b.html"
+  },
+  {
+    "title": "Cover Times of Node Counting on Grids and Bounded-Degree Graphs",
+    "author": "Qian Sun",
+    "file": "ant-coverage.pdf",
+    "sha256": "fe7364dd0edbcece8ca1ce2dc761eec6f24063b1ee70c92c4e6b73adb741e564",
+    "git_commit_utc": "2026-12-13T12:48:46Z",
+    "git_commit": "e6e84ef212161769f88cb386121a6b05241909c0",
+    "github_pdf": "https://github.com/sqa2022/research/blob/e6e84ef212161769f88cb386121a6b05241909c0/ant-coverage.pdf",
+    "original_problem": "https://www.learningtheory.org/colt2010/papers/OpenProblemKoenig.pdf"
+  },
+  {
+    "title": "Why Independent Edge Perturbations Fail to Sample Exponential Weights",
+    "author": "Qian Sun",
+    "file": "edge-perturbations.pdf",
+    "sha256": "04dab5115099e1b8bbbfd48793858904ea67baaa5c43e99d82a82fa0c515c377",
+    "git_commit_utc": "2026-12-13T12:05:49Z",
+    "git_commit": "02d2b30189bf13004aeadd82eab5fafdcc385364",
+    "github_pdf": "https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/edge-perturbations.pdf",
+    "original_problem": "https://mwarmuth.bitbucket.io/pubs/open/P3.pdf"
+  }
+]
