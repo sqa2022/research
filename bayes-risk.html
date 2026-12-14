@@ -3,10 +3,10 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Slowly Can Bayesian Predictive Risk Decay? | Qian Sun</title>
 <link rel="canonical" href="https://sqa2022.github.io/research/bayes-risk.html">
-<meta name="description" content="COLT 2011 · Question 2 open problem. An individual log-loss counterexample and a moment condition on the prior.">
+<meta name="description" content="One-step risk can lack a power-law bound even when cumulative excess log loss stays below one nat.">
 <meta name="author" content="Qian Sun">
 <meta name="robots" content="index,follow,max-snippet:-1">
-<meta property="og:title" content="How Slowly Can Bayesian Predictive Risk Decay? | Qian Sun"><meta property="og:description" content="COLT 2011 · Question 2 open problem. An individual log-loss counterexample and a moment condition on the prior.">
+<meta property="og:title" content="How Slowly Can Bayesian Predictive Risk Decay? | Qian Sun"><meta property="og:description" content="One-step risk can lack a power-law bound even when cumulative excess log loss stays below one nat.">
 <meta property="og:type" content="article"><meta property="og:url" content="https://sqa2022.github.io/research/bayes-risk.html">
 <meta name="citation_title" content="How Slowly Can Bayesian Predictive Risk Decay?">
 <meta name="citation_author" content="Qian Sun">
@@ -14,23 +14,25 @@
 <meta name="citation_pdf_url" content="https://sqa2022.github.io/research/bayes-risk.pdf">
 <meta name="citation_abstract_html_url" content="https://sqa2022.github.io/research/bayes-risk.html">
 <meta name="citation_language" content="en">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "How Slowly Can Bayesian Predictive Risk Decay?", "headline": "How Slowly Can Bayesian Predictive Risk Decay?", "author": {"@type": "Person", "name": "Qian Sun"}, "datePublished": "2026-12-13", "url": "https://sqa2022.github.io/research/bayes-risk.html", "inLanguage": "en", "abstract": "A countable Bayesian model can have total expected log loss relative to the truth below one nat while its one-step risk decays more slowly along a subsequence than every inverse power of the sample size. A fixed prior guarantees a positive power rate over all i.i.d. models exactly when its self-information has a finite positive moment.", "description": "An individual log-loss counterexample and a moment condition on the prior.", "isAccessibleForFree": true, "citation": {"@type": "ScholarlyArticle", "name": "Bounds on Individual Risk for Log-loss Predictors", "url": "https://proceedings.mlr.press/v19/grunwald11b.html"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://sqa2022.github.io/research/bayes-risk.pdf"}}</script>
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=2">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "How Slowly Can Bayesian Predictive Risk Decay?", "headline": "How Slowly Can Bayesian Predictive Risk Decay?", "author": {"@type": "Person", "name": "Qian Sun"}, "datePublished": "2026-12-13", "url": "https://sqa2022.github.io/research/bayes-risk.html", "inLanguage": "en", "abstract": "A countable Bayesian model can have total expected log loss relative to the truth below one nat while its one-step risk decays more slowly along a subsequence than every inverse power of the sample size. A fixed prior guarantees a positive power rate over all i.i.d. models exactly when its self-information has a finite positive moment.", "description": "One-step risk can lack a power-law bound even when cumulative excess log loss stays below one nat.", "isAccessibleForFree": true, "citation": {"@type": "ScholarlyArticle", "name": "Bounds on Individual Risk for Log-loss Predictors", "url": "https://proceedings.mlr.press/v19/grunwald11b.html"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://sqa2022.github.io/research/bayes-risk.pdf"}}</script>
+<script defer src="site.js?v=2"></script>
 </head><body id="top">
-<header><a class="brand" href="index.html"><img alt="" src="icon.svg" width="34" height="34">Qian Sun</a><nav aria-label="Main"><a href="index.html#papers">Papers</a><a href="https://github.com/sqa2022/research">GitHub ↗</a></nav></header>
-<main class="detail"><div class="kicker">Research note</div>
-<h1>How Slowly Can Bayesian Predictive Risk Decay?</h1><p class="by">Qian Sun　<time datetime="2026-12-13">13 December 2026</time></p>
-<div class="actions"><a class="download" href="bayes-risk.pdf" aria-label="Full text of How Slowly Can Bayesian Predictive Risk Decay? (PDF)"><svg aria-hidden="true" width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M2 1h7l5 5v11H2zM9 1v5h5M5 10h6m-6 3h4"/></svg>PDF</a><a href="#cite">Cite this paper</a><a href="https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/bayes-risk.pdf">GitHub version ↗</a></div>
+<main class="note">
+<a class="back" href="index.html#bayes-risk">← All papers</a>
+<h1>How Slowly Can Bayesian Predictive Risk Decay?</h1>
+<div class="byline">Qian Sun <span>·</span> <time datetime="2026-12-13">13 December 2026</time></div>
+<nav class="links"><a href="bayes-risk.pdf">Read PDF</a><a href="#cite">Cite</a><a href="https://github.com/sqa2022/research/blob/02d2b30189bf13004aeadd82eab5fafdcc385364/bayes-risk.pdf">GitHub</a></nav>
 <section><h2>Abstract</h2><p class="abstract">A countable Bayesian model can have total expected log loss relative to the truth below one nat while its one-step risk decays more slowly along a subsequence than every inverse power of the sample size. A fixed prior guarantees a positive power rate over all i.i.d. models exactly when its self-information has a finite positive moment.</p></section>
-<section class="problem"><h2>Original open problem · COLT 2011 · Question 2</h2>
-<a href="https://proceedings.mlr.press/v19/grunwald11b.html">Bounds on Individual Risk for Log-loss Predictors</a><div class="source">Peter D. Grünwald, Wojciech Kotłowski</div><p>An individual log-loss counterexample and a moment condition on the prior.</p></section>
-<section class="cite" id="cite"><div class="line"><h2>Citation</h2><button id="copy" type="button" hidden>Copy BibTeX</button></div><p>Qian Sun (2026). <em>How Slowly Can Bayesian Predictive Risk Decay?</em> Research note, 13 December 2026.</p><details><summary>BibTeX</summary><pre>@misc{sun2026bayesrisk,
+<section class="reference"><h2>Original problem</h2><p><a href="https://proceedings.mlr.press/v19/grunwald11b.html">Bounds on Individual Risk for Log-loss Predictors</a><br>Peter D. Grünwald, Wojciech Kotłowski</p></section>
+<section id="cite"><h2>Citation</h2>
+<p>Qian Sun (2026). <em>How Slowly Can Bayesian Predictive Risk Decay?</em>.</p>
+<div class="citation"><details><summary>BibTeX</summary><pre>@misc{sun2026bayesrisk,
   author = {Sun, Qian},
   title = {{How Slowly Can Bayesian Predictive Risk Decay?}},
   year = {2026},
   url = {https://sqa2022.github.io/research/bayes-risk.html}
-}</pre></details></section></main>
-<footer><span>Qian Sun　·　<a href="versions.json">Version history and checksums</a></span><a href="#top">Back to top ↑</a></footer>
+}</pre></details><button id="copy" type="button" hidden>Copy BibTeX</button></div>
+</section>
+</main>
 </body></html>

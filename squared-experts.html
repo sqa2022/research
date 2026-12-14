@@ -3,10 +3,10 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Squared Expert Weights and the Price of a Single Gradient Step | Qian Sun</title>
 <link rel="canonical" href="https://sqa2022.github.io/research/squared-experts.html">
-<meta name="description" content="COLT 2023 · Question 5 open problem. Single gradient steps and within-round updates for prediction with expert advice.">
+<meta name="description" content="With two experts, a single normalized gradient step per round can incur regret of order T^(1/3) or worse.">
 <meta name="author" content="Qian Sun">
 <meta name="robots" content="index,follow,max-snippet:-1">
-<meta property="og:title" content="Squared Expert Weights and the Price of a Single Gradient Step | Qian Sun"><meta property="og:description" content="COLT 2023 · Question 5 open problem. Single gradient steps and within-round updates for prediction with expert advice.">
+<meta property="og:title" content="Squared Expert Weights and the Price of a Single Gradient Step | Qian Sun"><meta property="og:description" content="With two experts, a single normalized gradient step per round can incur regret of order T^(1/3) or worse.">
 <meta property="og:type" content="article"><meta property="og:url" content="https://sqa2022.github.io/research/squared-experts.html">
 <meta name="citation_title" content="Squared Expert Weights and the Price of a Single Gradient Step">
 <meta name="citation_author" content="Qian Sun">
@@ -14,23 +14,25 @@
 <meta name="citation_pdf_url" content="https://sqa2022.github.io/research/squared-experts.pdf">
 <meta name="citation_abstract_html_url" content="https://sqa2022.github.io/research/squared-experts.html">
 <meta name="citation_language" content="en">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Squared Expert Weights and the Price of a Single Gradient Step", "headline": "Squared Expert Weights and the Price of a Single Gradient Step", "author": {"@type": "Person", "name": "Qian Sun"}, "datePublished": "2026-12-13", "url": "https://sqa2022.github.io/research/squared-experts.html", "inLanguage": "en", "abstract": "With two fixed experts and square loss, one normalized gradient step per outcome can incur regret of order at least T^(1/3) even with predictable adaptive steps. Centering losses and taking extragradient steps within a round achieves a time-uniform logarithmic bound for every mixable game with finite losses.", "description": "Single gradient steps and within-round updates for prediction with expert advice.", "isAccessibleForFree": true, "citation": {"@type": "ScholarlyArticle", "name": "Learning sparse linear concepts by priming the features", "url": "https://proceedings.mlr.press/v195/warmuth23a.html"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://sqa2022.github.io/research/squared-experts.pdf"}}</script>
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=2">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Squared Expert Weights and the Price of a Single Gradient Step", "headline": "Squared Expert Weights and the Price of a Single Gradient Step", "author": {"@type": "Person", "name": "Qian Sun"}, "datePublished": "2026-12-13", "url": "https://sqa2022.github.io/research/squared-experts.html", "inLanguage": "en", "abstract": "With two fixed experts and square loss, one normalized gradient step per outcome can incur regret of order at least T^(1/3) even with predictable adaptive steps. Centering losses and taking extragradient steps within a round achieves a time-uniform logarithmic bound for every mixable game with finite losses.", "description": "With two experts, a single normalized gradient step per round can incur regret of order T^(1/3) or worse.", "isAccessibleForFree": true, "citation": {"@type": "ScholarlyArticle", "name": "Learning sparse linear concepts by priming the features", "url": "https://proceedings.mlr.press/v195/warmuth23a.html"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://sqa2022.github.io/research/squared-experts.pdf"}}</script>
+<script defer src="site.js?v=2"></script>
 </head><body id="top">
-<header><a class="brand" href="index.html"><img alt="" src="icon.svg" width="34" height="34">Qian Sun</a><nav aria-label="Main"><a href="index.html#papers">Papers</a><a href="https://github.com/sqa2022/research">GitHub ↗</a></nav></header>
-<main class="detail"><div class="kicker">Research note</div>
-<h1>Squared Expert Weights and the Price of a Single Gradient Step</h1><p class="by">Qian Sun　<time datetime="2026-12-13">13 December 2026</time></p>
-<div class="actions"><a class="download" href="squared-experts.pdf" aria-label="Full text of Squared Expert Weights and the Price of a Single Gradient Step (PDF)"><svg aria-hidden="true" width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M2 1h7l5 5v11H2zM9 1v5h5M5 10h6m-6 3h4"/></svg>PDF</a><a href="#cite">Cite this paper</a><a href="https://github.com/sqa2022/research/blob/6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40/squared-experts.pdf">GitHub version ↗</a></div>
-<section><h2>Abstract</h2><p class="abstract">With two fixed experts and square loss, one normalized gradient step per outcome can incur regret of order at least T<sup>1/3</sup> even with predictable adaptive steps. Centering losses and taking extragradient steps within a round achieves a time-uniform logarithmic bound for every mixable game with finite losses.</p></section>
-<section class="problem"><h2>Original open problem · COLT 2023 · Question 5</h2>
-<a href="https://proceedings.mlr.press/v195/warmuth23a.html">Learning sparse linear concepts by priming the features</a><div class="source">Manfred K. Warmuth, Ehsan Amid</div><p>Single gradient steps and within-round updates for prediction with expert advice.</p></section>
-<section class="cite" id="cite"><div class="line"><h2>Citation</h2><button id="copy" type="button" hidden>Copy BibTeX</button></div><p>Qian Sun (2026). <em>Squared Expert Weights and the Price of a Single Gradient Step</em> Research note, 13 December 2026.</p><details><summary>BibTeX</summary><pre>@misc{sun2026squaredexperts,
+<main class="note">
+<a class="back" href="index.html#squared-experts">← All papers</a>
+<h1>Squared Expert Weights and the Price of a Single Gradient Step</h1>
+<div class="byline">Qian Sun <span>·</span> <time datetime="2026-12-13">13 December 2026</time></div>
+<nav class="links"><a href="squared-experts.pdf">Read PDF</a><a href="#cite">Cite</a><a href="https://github.com/sqa2022/research/blob/6b8cc4251eaba86f0ec96e6f8b6950b6d9877a40/squared-experts.pdf">GitHub</a></nav>
+<section><h2>Abstract</h2><p class="abstract">With two fixed experts and square loss, one normalized gradient step per outcome can incur regret of order at least <i>T</i><sup>1/3</sup> even with predictable adaptive steps. Centering losses and taking extragradient steps within a round achieves a time-uniform logarithmic bound for every mixable game with finite losses.</p></section>
+<section class="reference"><h2>Original problem</h2><p><a href="https://proceedings.mlr.press/v195/warmuth23a.html">Learning sparse linear concepts by priming the features</a><br>Manfred K. Warmuth, Ehsan Amid</p></section>
+<section id="cite"><h2>Citation</h2>
+<p>Qian Sun (2026). <em>Squared Expert Weights and the Price of a Single Gradient Step</em>.</p>
+<div class="citation"><details><summary>BibTeX</summary><pre>@misc{sun2026squaredexperts,
   author = {Sun, Qian},
   title = {{Squared Expert Weights and the Price of a Single Gradient Step}},
   year = {2026},
   url = {https://sqa2022.github.io/research/squared-experts.html}
-}</pre></details></section><section class="more"><h2>On the same problem</h2><a href="feature-priming.html">Optimal Diagonal Priming for Sparse Online Prediction →</a><a href="square-networks.html">Limits of Square-Parametrized Least Squares →</a></section></main>
-<footer><span>Qian Sun　·　<a href="versions.json">Version history and checksums</a></span><a href="#top">Back to top ↑</a></footer>
+}</pre></details><button id="copy" type="button" hidden>Copy BibTeX</button></div>
+</section>
+</main>
 </body></html>
