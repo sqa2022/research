@@ -14,25 +14,58 @@
 <meta name="citation_pdf_url" content="https://sqa2022.github.io/research/horizon-free.pdf">
 <meta name="citation_abstract_html_url" content="https://sqa2022.github.io/research/horizon-free.html">
 <meta name="citation_language" content="en">
-<link rel="stylesheet" href="site.css?v=2">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Horizon-Free Regret without a Polynomial Burn-In Term", "headline": "Horizon-Free Regret without a Polynomial Burn-In Term", "author": {"@type": "Person", "name": "Qian Sun"}, "datePublished": "2026-12-14", "url": "https://sqa2022.github.io/research/horizon-free.html", "inLanguage": "en", "abstract": "We study finite-horizon tabular reinforcement learning with a stationary transition law and known nonnegative rewards totaling at most one on each feasible trajectory. We give a high-probability regret bound of square-root order in the product of states, actions and episodes, up to logarithms of these quantities and inverse failure probability. The bound holds at every sample size. We estimate sliding differences of value functions, test each completed plan on reserved data and retire only the sample portion responsible for a failed test.", "description": "For known rewards with a unit return bound, the regret guarantee holds from the first episode.", "isAccessibleForFree": true, "citation": {"@type": "ScholarlyArticle", "name": "Asymptotically Optimal Regret for Reinforcement Learning without Horizon Dependence", "url": "https://arxiv.org/abs/2607.19854"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://sqa2022.github.io/research/horizon-free.pdf"}}</script>
-<script defer src="site.js?v=2"></script>
-</head><body id="top">
-<main class="note">
-<a class="back" href="index.html#horizon-free">← All papers</a>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Horizon-Free Regret without a Polynomial Burn-In Term","headline":"Horizon-Free Regret without a Polynomial Burn-In Term","author":{"@type":"Person","name":"Qian Sun"},"datePublished":"2026-12-14","url":"https://sqa2022.github.io/research/horizon-free.html","inLanguage":"en","abstract":"We study finite-horizon tabular reinforcement learning with a stationary transition law and known nonnegative rewards totaling at most one on each feasible trajectory. We give a high-probability regret bound of square-root order in the product of states, actions and episodes, up to logarithms of these quantities and inverse failure probability. The bound holds at every sample size. We estimate sliding differences of value functions, test each completed plan on reserved data and retire only the sample portion responsible for a failed test.","description":"For known rewards with a unit return bound, the regret guarantee holds from the first episode.","isAccessibleForFree":true,"encoding":{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://sqa2022.github.io/research/horizon-free.pdf"}}</script>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#182632;--secondary:#50606b;--green:#115f57;--rule:#d6e0df;--serif:Georgia,"Times New Roman",serif}
+body{margin:0;background:white;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:736px;width:calc(100% - 64px);margin:clamp(56px,10vh,112px) auto 70px}
+h1,h2,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(32px,4.6vw,47px);letter-spacing:-.033em;line-height:1.12;text-wrap:balance;overflow-wrap:break-word}
+.byline{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:19px 0 0;color:var(--secondary);font-size:15px}
+.author{color:var(--ink);font-size:17px;font-weight:500}
+time::before{content:"·";margin-right:12px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:24px 0 32px}
+a{display:inline-flex;align-items:center;gap:7px;font-size:15px;font-weight:500;color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--green);outline-offset:5px}
+a.pdf{background:var(--green);color:white;border-radius:6px;padding:9px 16px;font-weight:600}
+a.pdf:hover{background:#0a4842;text-decoration:none}
+svg{flex:none}
+section{border-top:1px solid var(--rule);padding-top:25px}
+h2{font-size:25px;letter-spacing:-.022em;line-height:1.3;margin-bottom:10px}
+.abstract{font:20px/1.62 var(--serif);text-wrap:pretty}
+sup{line-height:0;font-size:.73em}
+@media(max-width:650px){
+ main{width:calc(100% - 44px);margin:42px auto}
+ h1{font-size:clamp(29px,7.7vw,36px);line-height:1.15}
+ .byline{font-size:14px;margin-top:15px}
+ .author{font-size:16px}
+ nav{gap:10px 20px;margin:22px 0 26px}
+ .abstract{font-size:18px;line-height:1.56}
+ h2{font-size:23px}section{padding-top:20px}
+}
+@media(max-width:360px){main{width:calc(100% - 32px)}nav{column-gap:14px}a{font-size:14px}}
+@media print{main{width:100%;margin:0}nav{display:none}.byline{margin-bottom:18px}}
+</style>
+</head>
+<body>
+<main>
+<article>
+<header>
 <h1>Horizon-Free Regret without a Polynomial Burn-In Term</h1>
-<div class="byline">Qian Sun <span>·</span> <time datetime="2026-12-14">14 December 2026</time></div>
-<nav class="links"><a href="horizon-free.pdf">Read PDF</a><a href="#cite">Cite</a><a href="https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/horizon-free.pdf">GitHub</a></nav>
-<section><h2>Abstract</h2><p class="abstract">We study finite-horizon tabular reinforcement learning with a stationary transition law and known nonnegative rewards totaling at most one on each feasible trajectory. We give a high-probability regret bound of square-root order in the product of states, actions and episodes, up to logarithms of these quantities and inverse failure probability. The bound holds at every sample size. We estimate sliding differences of value functions, test each completed plan on reserved data and retire only the sample portion responsible for a failed test.</p></section>
-<section class="reference"><h2>Related work</h2><p><a href="https://arxiv.org/abs/2607.19854">Asymptotically Optimal Regret for Reinforcement Learning without Horizon Dependence</a><br>R. Zhou, Z. Zhang, M. Fazel, and S. S. Du</p></section>
-<section id="cite"><h2>Citation</h2>
-<p>Qian Sun (2026). <em>Horizon-Free Regret without a Polynomial Burn-In Term</em>.</p>
-<div class="citation"><details><summary>BibTeX</summary><pre>@misc{sun2026horizonfree,
-  author = {Sun, Qian},
-  title = {{Horizon-Free Regret without a Polynomial Burn-In Term}},
-  year = {2026},
-  url = {https://sqa2022.github.io/research/horizon-free.html}
-}</pre></details><button id="copy" type="button" hidden>Copy BibTeX</button></div>
+<p class="byline"><span class="author">Qian Sun</span><time datetime="2026-12-14">14 December 2026</time></p>
+<nav aria-label="Paper links">
+<a class="pdf" href="horizon-free.pdf" type="application/pdf"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 1H2v16h12V6L9 1Z M9 1v5h5 M5 10h6 M5 13h4"/></svg>Read PDF</a>
+<a href="https://arxiv.org/abs/2607.19854" title="Asymptotically Optimal Regret for Reinforcement Learning without Horizon Dependence">Original problem<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 2M3.5 2H12v8.5"/></svg></a>
+</nav>
+</header>
+<section aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p class="abstract">We study finite-horizon tabular reinforcement learning with a stationary transition law and known nonnegative rewards totaling at most one on each feasible trajectory. We give a high-probability regret bound of square-root order in the product of states, actions and episodes, up to logarithms of these quantities and inverse failure probability. The bound holds at every sample size. We estimate sliding differences of value functions, test each completed plan on reserved data and retire only the sample portion responsible for a failed test.</p>
 </section>
+</article>
 </main>
-</body></html>
+</body>
+</html>
