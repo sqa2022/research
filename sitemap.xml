@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://sqa2022.github.io/research/</loc></url>
+<url><loc>https://sqa2022.github.io/research/horizon-free.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/data-binnings.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/agent-regression.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/safe-bandits.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/online-rotations.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/calibration-memory.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/pomdp-gap.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/pomdp-supremum.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/reciprocal-rank.html</loc></url>
+<url><loc>https://sqa2022.github.io/research/relu-max.html</loc></url>
 <url><loc>https://sqa2022.github.io/research/tensor-als.html</loc></url>
 <url><loc>https://sqa2022.github.io/research/matrix-games.html</loc></url>
 <url><loc>https://sqa2022.github.io/research/matrix-perturbations.html</loc></url>

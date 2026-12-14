@@ -1,5 +1,105 @@
 [
   {
+    "title": "Horizon-Free Regret without a Polynomial Burn-In Term",
+    "author": "Qian Sun",
+    "file": "horizon-free.pdf",
+    "sha256": "373c45e7560ed325b02a515b65c6bc34fe7af9eafe739ec322b447a79eab02c8",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/horizon-free.pdf",
+    "original_problem": "https://arxiv.org/abs/2607.19854"
+  },
+  {
+    "title": "A Sharp Sample Lower Bound for Testing Data Binnings",
+    "author": "Qian Sun",
+    "file": "data-binnings.pdf",
+    "sha256": "0a54fa343159815e4d3edb3cbbccb828112f8173b82bff8b1d24a1bff8c55718",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/data-binnings.pdf",
+    "original_problem": "https://arxiv.org/abs/2004.12893"
+  },
+  {
+    "title": "Testing for Task-Level Regressions in Agent Evaluation",
+    "author": "Qian Sun",
+    "file": "agent-regression.pdf",
+    "sha256": "a54b76dbe92b8d34f5445a42ff5599ede801944f30f6884e5da59c3abf161cd8",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/agent-regression.pdf",
+    "original_problem": "https://arxiv.org/abs/1911.12568"
+  },
+  {
+    "title": "Minimax Regret for Linear Bandits with Simultaneous Stage-Wise Safety",
+    "author": "Qian Sun",
+    "file": "safe-bandits.pdf",
+    "sha256": "86381a0e366005f7bbc72f25db58c6b371e64e7c4b873b7251299efe525c9a11",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/safe-bandits.pdf",
+    "original_problem": "https://jmlr.org/papers/v26/24-0267.html"
+  },
+  {
+    "title": "Minimax Regret for Online Learning of Proper Rotations",
+    "author": "Qian Sun",
+    "file": "online-rotations.pdf",
+    "sha256": "f6d3ef3523905a379ac4b5681511e97ddb6c63eb48f7d4f0b60a36c28997be40",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/online-rotations.pdf",
+    "original_problem": "https://proceedings.mlr.press/v19/kotlowski11b.html"
+  },
+  {
+    "title": "Calibrated Forecasting with Logarithmic Precision",
+    "author": "Qian Sun",
+    "file": "calibration-memory.pdf",
+    "sha256": "e3658d81a5c0f7a64e858d0ad0992fca39ae4ff57f97dda4737205fb39fc821d",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/calibration-memory.pdf",
+    "original_problem": "https://proceedings.mlr.press/v19/abernethy11a.html"
+  },
+  {
+    "title": "The Value of Randomization in Contractive POMDPs",
+    "author": "Qian Sun",
+    "file": "pomdp-gap.pdf",
+    "sha256": "b6c6b9c0df0073499c087d5f001b69d8de0f645d362cb5fe5d0469fd455ac866",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/pomdp-gap.pdf",
+    "original_problem": "https://proceedings.mlr.press/v49/azizzadenesheli16b.html"
+  },
+  {
+    "title": "Supremum Thresholds for Memoryless Average-Reward POMDPs",
+    "author": "Qian Sun",
+    "file": "pomdp-supremum.pdf",
+    "sha256": "b77d35f07f33d28b21f38627ee61ca6defade6f06a65a051da1e9360702376a7",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/pomdp-supremum.pdf",
+    "original_problem": "https://proceedings.mlr.press/v49/azizzadenesheli16b.html"
+  },
+  {
+    "title": "The Query Cost of Unbiased Reciprocal Rank",
+    "author": "Qian Sun",
+    "file": "reciprocal-rank.pdf",
+    "sha256": "9f200ba09a867d058998b3f1fc594bb2f27dbfa8366a32079de85a7c1107cceb",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/reciprocal-rank.pdf",
+    "original_problem": "https://research.google/pubs/on-sampled-metrics-for-item-recommendation/"
+  },
+  {
+    "title": "A Second-Layer Width Bound for Exact Maxima in ReLU Networks",
+    "author": "Qian Sun",
+    "file": "relu-max.pdf",
+    "sha256": "242dbe592fcf32872450dae840caedfa52bfe274491472a12d60dbfd5bfa0101",
+    "git_commit_utc": "2026-12-14T12:47:40Z",
+    "git_commit": "122db23efe8139283f5d8d71a9310584e22d205b",
+    "github_pdf": "https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/relu-max.pdf",
+    "original_problem": "https://arxiv.org/abs/2610.26795"
+  },
+  {
     "title": "Tensor Decomposition by Iterative Whitening and Rank-One ALS",
     "author": "Qian Sun",
     "file": "tensor-als.pdf",
