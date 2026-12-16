@@ -1,67 +1,100 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Horizon-Free Regret without a Polynomial Burn-In Term | Qian Sun</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In | Qian Sun</title>
 <link rel="canonical" href="https://sqa2022.github.io/research/horizon-free.html">
-<meta name="description" content="For known rewards with a unit return bound, the regret guarantee holds from the first episode.">
+<link rel="alternate" type="application/pdf" href="https://sqa2022.github.io/research/horizon-free.pdf">
+<meta name="description" content="Qian Sun gives a horizon-free regret bound for tabular episodic reinforcement learning that removes the polynomial burn-in term for every episode count.">
 <meta name="author" content="Qian Sun">
 <meta name="robots" content="index,follow,max-snippet:-1">
-<meta property="og:title" content="Horizon-Free Regret without a Polynomial Burn-In Term | Qian Sun"><meta property="og:description" content="For known rewards with a unit return bound, the regret guarantee holds from the first episode.">
-<meta property="og:type" content="article"><meta property="og:url" content="https://sqa2022.github.io/research/horizon-free.html">
-<meta name="citation_title" content="Horizon-Free Regret without a Polynomial Burn-In Term">
+<meta name="citation_title" content="Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In">
 <meta name="citation_author" content="Qian Sun">
 <meta name="citation_publication_date" content="2026/12/14">
 <meta name="citation_pdf_url" content="https://sqa2022.github.io/research/horizon-free.pdf">
 <meta name="citation_abstract_html_url" content="https://sqa2022.github.io/research/horizon-free.html">
 <meta name="citation_language" content="en">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Horizon-Free Regret without a Polynomial Burn-In Term","headline":"Horizon-Free Regret without a Polynomial Burn-In Term","author":{"@type":"Person","name":"Qian Sun"},"datePublished":"2026-12-14","url":"https://sqa2022.github.io/research/horizon-free.html","inLanguage":"en","abstract":"We study finite-horizon tabular reinforcement learning with a stationary transition law and known nonnegative rewards totaling at most one on each feasible trajectory. We give a high-probability regret bound of square-root order in the product of states, actions and episodes, up to logarithms of these quantities and inverse failure probability. The bound holds at every sample size. We estimate sliding differences of value functions, test each completed plan on reserved data and retire only the sample portion responsible for a failed test.","description":"For known rewards with a unit return bound, the regret guarantee holds from the first episode.","isAccessibleForFree":true,"encoding":{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://sqa2022.github.io/research/horizon-free.pdf"}}</script>
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="17">
+<meta name="citation_keywords" content="tabular reinforcement learning; horizon-free regret; Markov decision processes">
+<meta name="citation_abstract" content="We give a horizon-free regret bound of Õ(√(SAK)) for episodic reinforcement learning in time-homogeneous tabular Markov decision processes with S states, A actions, and K episodes. Rewards are known, nonnegative, and sum to at most one along each trajectory. The bound holds with high probability for every K and removes the additive Õ(S⁸A³) term in the bound of Zhou et al. (2026). Our algorithm estimates differences between values at geometrically spaced horizons. At each scale, monotonicity bounds the number of intervals on which a given successor state contributes a large difference. This lets us reuse samples across planning steps. We check each completed value table on held-out samples and bound the total cost of failed tests across all state-action pairs. A convex potential absorbs the variance terms in the estimation error. All logarithmic factors are independent of the horizon.">
+<meta property="og:title" content="Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In">
+<meta property="og:description" content="Qian Sun gives a horizon-free regret bound for tabular episodic reinforcement learning that removes the polynomial burn-in term for every episode count.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sqa2022.github.io/research/horizon-free.html">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-16">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://sqa2022.github.io/research/horizon-free.html#article","mainEntityOfPage":"https://sqa2022.github.io/research/horizon-free.html","headline":"Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In","name":"Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In","url":"https://sqa2022.github.io/research/horizon-free.html","author":{"@type":"Person","name":"Qian Sun"},"datePublished":"2026-12-14","dateModified":"2026-12-16","inLanguage":"en","isAccessibleForFree":true,"abstract":"We give a horizon-free regret bound of Õ(√(SAK)) for episodic reinforcement learning in time-homogeneous tabular Markov decision processes with S states, A actions, and K episodes. Rewards are known, nonnegative, and sum to at most one along each trajectory. The bound holds with high probability for every K and removes the additive Õ(S⁸A³) term in the bound of Zhou et al. (2026). Our algorithm estimates differences between values at geometrically spaced horizons. At each scale, monotonicity bounds the number of intervals on which a given successor state contributes a large difference. This lets us reuse samples across planning steps. We check each completed value table on held-out samples and bound the total cost of failed tests across all state-action pairs. A convex potential absorbs the variance terms in the estimation error. All logarithmic factors are independent of the horizon.","description":"Qian Sun gives a horizon-free regret bound for tabular episodic reinforcement learning that removes the polynomial burn-in term for every episode count.","keywords":["reinforcement learning","regret bounds","Markov decision processes","tabular reinforcement learning"],"encoding":{"@type":"MediaObject","contentUrl":"https://sqa2022.github.io/research/horizon-free.pdf","encodingFormat":"application/pdf","contentSize":"295378 bytes"},"citation":{"@type":"ScholarlyArticle","name":"Asymptotically Optimal Regret for Reinforcement Learning without Horizon Dependence","url":"https://arxiv.org/abs/2607.19854v1"}}</script>
 <style>
+:root{--ink:#142733;--muted:#536570;--accent:#106056;--rule:#d8e2e0;--serif:Georgia,'Times New Roman',serif;color-scheme:light}
 *{box-sizing:border-box}
-:root{color-scheme:light;--ink:#182632;--secondary:#50606b;--green:#115f57;--rule:#d6e0df;--serif:Georgia,"Times New Roman",serif}
-body{margin:0;background:white;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:736px;width:calc(100% - 64px);margin:clamp(56px,10vh,112px) auto 70px}
+body{background:#fff;color:var(--ink);margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{margin:clamp(40px,7vh,84px) auto 68px;width:min(760px,100% - 64px)}
 h1,h2,p{margin:0}
+.label,nav,.history{display:flex;align-items:center;flex-wrap:wrap}
+.label{gap:12px;color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.125em;text-transform:uppercase}
+.label:before{content:"";width:26px;background:currentColor;height:2px}
 h1,h2{font-family:var(--serif);font-weight:400}
-h1{font-size:clamp(32px,4.6vw,47px);letter-spacing:-.033em;line-height:1.12;text-wrap:balance;overflow-wrap:break-word}
-.byline{margin:19px 0 0;font-size:17px;font-weight:500}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:24px 0 32px}
-a{display:inline-flex;align-items:center;gap:7px;font-size:15px;font-weight:500;color:var(--green);text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:4px}
-a:focus-visible{outline:2px solid var(--green);outline-offset:5px}
-a.pdf{background:var(--green);color:white;border-radius:6px;padding:9px 16px;font-weight:600}
-a.pdf:hover{background:#0a4842;text-decoration:none}
+h1{font-size:clamp(33px,5.15vw,49px);line-height:1.105;letter-spacing:-.03em;margin:17px 0 16px;text-wrap:balance}
+.byline{font-size:19px;font-weight:550;letter-spacing:-.012em}
+nav{gap:14px 25px;margin:23px 0 30px}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#96b8b1}
+nav a{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:550;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-color:currentColor}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.paper{background:var(--accent);color:#fff;border-radius:5px;padding:10px 17px}
+.paper:hover{background:#0b4841;text-decoration:none}
 svg{flex:none}
-section{border-top:1px solid var(--rule);padding-top:25px}
-h2{font-size:25px;letter-spacing:-.022em;line-height:1.3;margin-bottom:10px}
-.abstract{font:20px/1.62 var(--serif);text-wrap:pretty}
-sup{line-height:0;font-size:.73em}
-@media(max-width:650px){
- main{width:calc(100% - 44px);margin:42px auto}
- h1{font-size:clamp(29px,7.7vw,36px);line-height:1.15}
- .byline{font-size:16px;margin-top:15px}
- nav{gap:10px 20px;margin:22px 0 26px}
- .abstract{font-size:18px;line-height:1.56}
- h2{font-size:23px}section{padding-top:20px}
+section,footer{border-top:1px solid var(--rule);padding-top:22px}
+h2{font-size:26px;letter-spacing:-.019em;line-height:1.35;margin-bottom:9px}
+.abstract{font:20px/1.56 var(--serif);text-wrap:pretty;color:#1e303b}
+.math{white-space:nowrap;font-family:'Cambria Math',var(--serif)}
+.rad{border-top:1px solid currentColor;padding:0 .04em}
+sup{line-height:0;font-size:.72em}
+footer{margin-top:26px;color:var(--muted);font-size:14px;line-height:1.65}
+.history{gap:4px 20px;justify-content:space-between}
+details{margin-top:15px}
+summary{color:var(--accent);cursor:pointer;font-weight:550;width:fit-content}
+pre{font:13px/1.65 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f6f5;padding:16px;border-radius:5px;color:var(--ink)}
+@media(max-width:610px){
+ main{width:calc(100% - 40px);margin:35px auto 40px}
+ h1{font-size:clamp(29px,7.85vw,38px);line-height:1.135}
+ .label{font-size:11px}.byline{font-size:17px}
+ nav{gap:12px 18px;margin:19px 0 24px}nav a{font-size:14px}.paper{padding:9px 14px}
+ section,footer{padding-top:18px}h2{font-size:23px}.abstract{font-size:18px;line-height:1.56}
+ .history{display:grid}
 }
-@media(max-width:360px){main{width:calc(100% - 32px)}nav{column-gap:14px}a{font-size:14px}}
-@media print{main{width:100%;margin:0}nav{display:none}.byline{margin-bottom:18px}}
+@media print{main{margin:0;width:100%}nav,details{display:none}header{margin-bottom:20px}}
 </style>
 </head>
 <body>
 <main>
 <article>
 <header>
-<h1>Horizon-Free Regret without a Polynomial Burn-In Term</h1>
+<p class="label">Preprint &nbsp;·&nbsp; 17 pages</p>
+<h1>Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In</h1>
 <p class="byline">Qian Sun</p>
 <nav aria-label="Paper links">
-<a class="pdf" href="horizon-free.pdf" type="application/pdf"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 1H2v16h12V6L9 1Z M9 1v5h5 M5 10h6 M5 13h4"/></svg>Read PDF</a>
-<a href="https://arxiv.org/abs/2607.19854" title="Asymptotically Optimal Regret for Reinforcement Learning without Horizon Dependence">Original problem<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 2M3.5 2H12v8.5"/></svg></a>
+<a class="paper" href="horizon-free.pdf" type="application/pdf"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 1H2v16h12V6L9 1Z M9 1v5h5 M5 10h6 M5 13h4"/></svg>Read PDF</a>
+<a href="horizon-free.bib" download="sun2026horizonfree.bib">BibTeX<svg width="14" height="15" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1v9m-4-4 4 4 4-4M2 11v3h12v-3"/></svg></a>
+<a href="https://arxiv.org/abs/2607.19854v1" title="Zhou et al., Section 5">Original problem<svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 2M3 2h9v9"/></svg></a>
 </nav>
 </header>
 <section aria-labelledby="abstract">
 <h2 id="abstract">Abstract</h2>
-<p class="abstract">We study finite-horizon tabular reinforcement learning with a stationary transition law and known nonnegative rewards totaling at most one on each feasible trajectory. We give a high-probability regret bound of square-root order in the product of states, actions and episodes, up to logarithms of these quantities and inverse failure probability. The bound holds at every sample size. We estimate sliding differences of value functions, test each completed plan on reserved data and retire only the sample portion responsible for a failed test.</p>
+<p class="abstract">We give a horizon-free regret bound of <span class="math"><i>Õ</i>(√<span class="rad"><i>SAK</i></span>)</span> for episodic reinforcement learning in time-homogeneous tabular Markov decision processes with <i>S</i> states, <i>A</i> actions, and <i>K</i> episodes. Rewards are known, nonnegative, and sum to at most one along each trajectory. The bound holds with high probability for every <i>K</i> and removes the additive <span class="math"><i>Õ</i>(<i>S</i><sup>8</sup><i>A</i><sup>3</sup>)</span> term in the bound of Zhou et al. (2026). Our algorithm estimates differences between values at geometrically spaced horizons. At each scale, monotonicity bounds the number of intervals on which a given successor state contributes a large difference. This lets us reuse samples across planning steps. We check each completed value table on held-out samples and bound the total cost of failed tests across all state-action pairs. A convex potential absorbs the variance terms in the estimation error. All logarithmic factors are independent of the horizon.</p>
 </section>
+<footer>
+<div class="history"><span>First posted <a href="https://github.com/sqa2022/research/blob/122db23efe8139283f5d8d71a9310584e22d205b/horizon-free.pdf"><time datetime="2026-12-14">14 December 2026</time></a></span><span>Revised <time datetime="2026-12-16">16 December 2026</time></span></div>
+<details><summary>Cite this preprint</summary><pre>@misc{sun2026horizonfree,
+  author = {Sun, Qian},
+  title  = {{Horizon-Free Regret for Tabular Reinforcement Learning without Polynomial Burn-In}},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://sqa2022.github.io/research/horizon-free.html}
+}</pre></details>
+</footer>
 </article>
 </main>
 </body>
